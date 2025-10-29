@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Marius Sirbeanu - Consultant Financiar (DVAG)</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --green:#0f3a32;
+      --accent:#13473e;
+      --text:#1a1a1a;
+      --muted:#6b7280;
+      --bg:#f7f7f7;
+      --white:#ffffff;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family:'Montserrat',system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
+      color:var(--text);
+      background:var(--bg);
+      line-height:1.6;
+    }
+    .container{max-width:1000px;margin:0 auto;padding:24px}
+    .hero{
+      background:linear-gradient(135deg,var(--green),var(--accent));
+      color:var(--white);
+      border-radius:20px;
+      padding:48px 28px;
+      margin:24px 0 16px;
+      box-shadow:0 10px 28px rgba(0,0,0,.15);
+    }
+    h1{margin:0 0 8px;font-size:32px;line-height:1.2}
+    .role{opacity:.95;font-weight:500}
+    .grid{display:grid;gap:14px}
+    @media(min-width:800px){.grid{grid-template-columns:1fr 1fr}}
+    section{background:#fff;border-radius:16px;padding:22px;margin:16px 0;box-shadow:0 8px 20px rgba(0,0,0,.06)}
+    h2{margin:0 0 12px;font-size:22px}
+    ul{margin:0;padding-left:18px}
+    .badge{
+      display:inline-block;background:#e7f2ef;color:#0f3a32;
+      padding:6px 10px;border-radius:999px;font-size:12px;margin:6px 6px 0 0
+    }
+    .card{border:1px solid #eef0f2;border-radius:14px;padding:14px}
+    .cta{
+      display:flex;flex-wrap:wrap;gap:10px;margin-top:12px
+    }
+    .btn{
+      text-decoration:none;display:inline-block;border-radius:12px;padding:12px 16px;
+      font-weight:600;border:2px solid var(--green);color:var(--green);background:#fff
+    }
+    .btn.primary{background:var(--green);color:#fff;border-color:var(--green)}
+    .small{color:var(--muted);font-size:14px}
+    .list-2col{columns:2;column-gap:18px}
+    @media(max-width:640px){.list-2col{columns:1}}
+    footer{color:#6b7280;font-size:14px;text-align:center;padding:18px 0}
+    .contact{
+      display:grid;gap:10px
+    }
+    .contact a{color:var(--green);text-decoration:none}
+    .contact code{background:#f3f4f6;padding:2px 6px;border-radius:8px}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="hero">
+      <h1>Marius Sirbeanu</h1>
+      <div class="role">Consultant Financiar · Partener DVAG</div>
+      <div class="cta" style="margin-top:14px">
+        <a class="btn primary" href="#contact">Programeaza o discutie</a>
+        <a class="btn" href="#servicii">Vezi servicii</a>
+      </div>
+    </div>
+
+    <section id="servicii">
+      <h2>Servicii principale</h2>
+      <div class="grid">
+        <div class="card">
+          <strong>Plan financiar personal</strong>
+          <ul>
+            <li>Analiza situatiei si obiectivelor</li>
+            <li>Bugetare, fond de urgenta, optimizare costuri</li>
+            <li>Strategii pe etape: 3, 12, 36 luni</li>
+          </ul>
+        </div>
+        <div class="card">
+          <strong>Protectie si asigurari</strong>
+          <ul>
+            <li>RCA, CASCO, locuinta, raspundere civila</li>
+            <li>Asigurari de sanatate si accidente</li>
+            <li>Optimizare polite si comparatii</li>
+          </ul>
+        </div>
+        <div class="card">
+          <strong>Economisire si investitii</strong>
+          <ul>
+            <li>ETF/planuri periodice si diversificare</li>
+            <li>Aur investitional (monede/lingouri)</li>
+            <li>Bauspar, produse cu garantii</li>
+          </ul>
+        </div>
+        <div class="card">
+          <strong>Pensii si avantaje fiscale</strong>
+          <ul>
+            <li>Riester, Rurup, pensii private</li>
+            <li>Optimizare contributii si alocatii</li>
+            <li>Strategii pentru familie</li>
+          </ul>
+        </div>
+      </div>
+      <div class="small" style="margin-top:8px">
+        Notita: recomand doar variante pe care le intelegi, fara presiune de timp si cu riscuri transparente.
+      </div>
+    </section>
+
+    <section>
+      <h2>De ce cu mine</h2>
+      <span class="badge">Limbile: RO / DE</span>
+      <span class="badge">Analiza personalizata</span>
+      <span class="badge">Fara promisiuni nerealiste</span>
+      <p class="small">Lucram pe claritate, siguranta si planuri simple care se pot pune in practica imediat.</p>
+    </section>
+
+    <section>
+      <h2>Proces in 4 pasi</h2>
+      <ol>
+        <li>Discutie initiala gratuita (20–30 min).</li>
+        <li>Strangere date si propuneri (1–2 optiuni pe buget).</li>
+        <li>Alegere si implementare.</li>
+        <li>Monitorizare si optimizare periodica.</li>
+      </ol>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <div class="contact">
+        <div><strong>Telefon:</strong> <a href="tel:+491601477640">+49 160 1477640</a></div>
+        <div><strong>Email:</strong> <a href="mailto:maryusdvag@gmail.com">maryusdvag@gmail.com</a></div>
+        <div><strong>Programari:</strong> trimite un email cu subiectul <code>Consultanta DVAG</code>.</div>
+      </div>
+      <div class="cta" style="margin-top:12px">
+        <a class="btn primary" href="mailto:maryusdvag@gmail.com?subject=Consultanta%20DVAG&body=Salut%2C%20aș%20dori%20o%20discutie%20de%2030%20de%20minute.">Scrie-mi acum</a>
+      </div>
+      <p class="small">Pagina simpla, fara cookies si urmarire. Ultima actualizare: 2025-10-29.</p>
+    </section>
+
+    <footer>© 2025 Marius Sirbeanu · Partener DVAG</footer>
+  </div>
+</body>
+</html>
